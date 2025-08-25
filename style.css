@@ -1,0 +1,533 @@
+** {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(270deg, #ff9a9e, #fad0c4, #fbc2eb, #a1c4fd);
+  background-size: 800% 800%;
+  animation: gradientBG 15s ease infinite;
+}
+
+
+/* ทำให้พื้นหลังมีการเคลื่อนไหว */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+/* Navbar */
+.navbar {
+  background-color: #00BFFF;
+  padding: 16px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar a {
+  color: #ffffff;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.logo a {
+  color: rgb(221, 145, 145);
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+.navbar a:hover {
+  color: #ffe600;
+}
+.nav-links a:hover { color: #ffdd57; }
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 10%;
+  gap: 30px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #fff1f3, #ffe0b2); /* แทนสีขาว */
+  color: #333;
+}
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h2 {
+  font-size: 2.8rem;
+  color: #000000;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+.hero-text button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #00BFFF;
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.hero {
+  display: flex;
+  align-items: center;   /* จัดให้ข้อความกับรูปอยู่กึ่งกลางแนวตั้ง */
+  justify-content: space-between;
+  padding: 40px;
+  background: #fdfdfd;
+  gap: 30px; /* ระยะห่างระหว่างข้อความกับรูป */
+}
+.hero {
+  background: linear-gradient(135deg, #ffe0f0, #d0f0ff);
+}
+
+
+.hero-text {
+  flex: 1;
+  font-size: 1.2rem;
+}
+
+.hero-text h2 {
+  font-size: 2.2rem;  /* ขยายหัวข้อใหญ่ขึ้น */
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.hero-text button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #00BFFF;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.hero-text button:hover {
+  background: #009ACD;
+}
+
+.hero-image {
+  width: 50%;
+  height: 360px; /* เพิ่มความสูงกล่อง hero */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* ครอบเต็มพื้นที่กล่อง */
+  border-radius: 12px;
+}
+
+.features  {
+  display: flex;
+  flex-direction: column;      /* จัดเรียงแนวตั้ง */
+  justify-content: center;     /* จัดเนื้อหาให้อยู่ตรงกลางแนวตั้ง */
+  align-items: center;         /* จัดเนื้อหาให้อยู่ตรงกลางแนวนอน */
+  background: linear-gradient(135deg, #ffe0f0, #d0f0ff); 
+  border-radius: 12px;
+  padding: 20px;
+  flex: 1;
+  min-width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.features .box:hover {
+  transform: translateY(-6px);
+  background: linear-gradient(135deg, #ffd1dc, #a1c4fd); /* hover gradient */
+}
+.features h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+  color: #000000;
+}
+.feature-boxes {
+  display: flex;
+  gap: 20px;           /* ระยะห่างระหว่างกล่อง */
+  flex-wrap: wrap;      /* ให้เลื่อนไปบรรทัดใหม่ถ้าหน้าจอเล็ก */
+}
+
+.features .box {
+  flex: 250px;           /* ขยายเท่ากัน */
+  min-height: 300px;          /* เพิ่มความสูงขั้นต่ำ */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;    /* จัดข้อความตรงกลางแนวตั้ง */
+  align-items: center;        /* จัดข้อความตรงกลางแนวนอน */
+  text-align: center;         /* ข้อความหลายบรรทัดอยู่กลาง */
+  background: linear-gradient(135deg, #ffe0f0, #d0f0ff);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.feature-boxes {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;       /* เลื่อนบรรทัดใหม่เมื่อหน้าจอเล็ก */
+  align-items: stretch;  /* ทำให้กล่องสูงเท่ากัน */
+}
+
+.features .box:hover {
+  transform: translateY(-6px);
+  background: linear-gradient(135deg, #ffd1dc, #a1c4fd);
+}
+
+.box {
+  background-color: #e0f7fa;
+  border-radius: 12px;
+  padding: 20px;
+  flex: 1;
+  min-width: 250px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-6px);
+  background: linear-gradient(120deg, #ffe0b2, #ffd1dc);
+}
+.img-placeholder {
+  width: 100%;
+  height: 150px;
+  background-color: #333;
+  margin-bottom: 15px;
+}
+
+.box h3 {
+  margin-bottom: 10px;
+}
+
+.box p {
+  margin-bottom: 15px;
+}
+
+.box button {
+  background-color: #FF6F61;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.box button:hover {
+  background-color: #e85c50;
+}
+
+
+
+.footer {
+ background: linear-gradient(135deg, #7b68ee, #9b59b6);
+  color: #fff;
+  padding: 40px 10%;
+  border-radius: 20px 20px 0 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-section h4 {
+  border-bottom: 2px solid #FFB347;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.footer-section ul li span {
+  background-color: #f2802f;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 3px;
+  margin-right: 8px;
+  font-size: 12px;
+}
+
+.footer-section p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.social li a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 13px;
+  border-top: 1px solid #ffffff;
+  padding-top: 15px;
+}
+
+.box img.box-image {
+  width: 100%;         
+  height: 150px;       
+  object-fit: cover;   
+  border-radius: 4px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+/* ภาพโลโก้ */
+.logo-img {
+  height: 60px;            /* ปรับความสูงของโลโก้ */
+  width: auto;             /* รักษาสัดส่วนอัตโนมัติ */
+  margin-right: 12px;      /* เว้นระยะจากข้อความ */
+  border-radius: 8px;      /* มุมโค้งเล็กน้อย */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);  /* เงาเล็กๆ */
+  transition: transform 0.3s ease;          /* สำหรับเอฟเฟกต์ hover */
+}
+
+/* เอฟเฟกต์เวลาเอาเมาส์ชี้โลโก้ */
+.logo-img:hover {
+  transform: scale(1.05);  /* ขยายเล็กน้อย */
+}
+
+.logo-text {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-decoration: none;
+    transform: translateY(-20px); /* เลื่อนขึ้น 5px */
+  display: inline-block;       /* ต้องใส่เพื่อให้ transform ทำงานกับ <a> */
+}
+
+.search-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-form input[type="text"] {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.search-form button {
+  padding: 6px 12px;
+  background-color: #f2802f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.search-form button:hover {
+  background-color: #e26f1e;
+}
+
+
+
+.products {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.products h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #ff4081;
+}
+
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.product-card {
+  display: flex;
+  background: linear-gradient(135deg, #ffe0f0, #d0f0ff);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-image {
+  flex: 1;
+}
+
+.product-image img {
+  width: 30%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-info {
+  flex: 1;
+  padding: 20px;
+  text-align: left;
+}
+
+.product-info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.product-info p {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.price {
+  display: block;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #ff4081;
+  margin-bottom: 10px;
+}
+
+.btn-buy {
+  background: #ff4081;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-buy:hover {
+  background: #e73370;
+}
+
+
+/* ส่วนช่องทางการชำระเงิน */
+.payment {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.payment h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #ff5f7e;
+}
+
+.payment-box {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.payment-box .method {
+  background: linear-gradient(135deg, #ffd1dc, #a1c4fd);
+  border-radius: 16px;
+  padding: 20px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.payment-box .method img {
+  width: 100%;
+  height: 50%;
+  margin-bottom: 15px;
+}
+
+/* ส่วนโพสต์ล่าสุด */
+.latest-posts {
+  padding: 40px 20px;
+  background: #fff0f5;
+}
+
+.latest-posts h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #6a5acd;
+}
+
+.posts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.post {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.post h3 {
+  margin-bottom: 10px;
+  color: #ff69b4;
+}
+
+.post span {
+  font-size: 0.8rem;
+  color: #888;
+}
+

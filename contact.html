@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ติดต่อเรา | STATIONERY</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- เมนูนำทาง -->
+  <nav class="navbar">
+    <div class="logo-box">
+      <img src="kkuu.png" alt="โลโก้ร้าน" class="logo-img" />
+      <span class="logo-text">STATIONERY</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">หน้าหลัก</a></li>
+      <li><a href="products.html">รายการสินค้า</a></li>
+      <li><a href="payment.html">ช่องทางการชำระเงิน</a></li>
+      <li><a href="contact.html" class="active">ติดต่อเรา</a></li>
+    </ul>
+  </nav>
+
+  <!-- เนื้อหาหน้าติดต่อเรา -->
+  <main class="contact-container">
+    <h1>ติดต่อเรา</h1>
+    <p class="subtitle">หากคุณมีคำถาม ข้อเสนอแนะ หรืออยากพูดคุย สามารถกรอกแบบฟอร์มด้านล่างได้เลย</p>
+
+    <!-- ฟอร์มติดต่อ -->
+    <form class="contact-form" action="#" method="post">
+      <label for="name">ชื่อ</label>
+      <input type="text" id="name" name="name" placeholder="กรอกชื่อของคุณ" required>
+
+      <label for="email">อีเมล</label>
+      <input type="email" id="email" name="email" placeholder="example@email.com" required>
+
+      <label for="message">ข้อความ</label>
+      <textarea id="message" name="message" rows="6" placeholder="เขียนข้อความของคุณ..." required></textarea>
+
+      <button type="submit">ส่งข้อความ</button>
+    </form>
+
+    <!-- ข้อมูลติดต่อเพิ่มเติม -->
+    <div class="contact-info">
+      <h2>ข้อมูลติดต่อ</h2>
+      <p><strong>อีเมล:</strong> info@example.com</p>
+      <p><strong>โทร:</strong> 064-8737355</p>
+      <p><strong>ที่อยู่:</strong> 117/4 ม.2 ต.เวียงสระ อ.เวียงสระ จ.สุราษฎร์ธานี 84190</p>
+    </div>
+  </main>
+
+  <!-- ฟุตเตอร์ -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>โพสต์ล่าสุด</h4>
+        <ul>
+          <li><span>27</span> ชุดปากกา</li>
+          <li><span>27</span> สีเทียน</li>
+          <li><span>27</span> อุปกรณ์สำนักงาน</li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>เกี่ยวกับ</h4>
+        <p>STATIONERY ตั้งอยู่ที่ 117/4 ม.2 ต.เวียงสระ อ.เวียงสระ จ.สุราษฎร์ธานี 84190</p>
+      </div>
+      <div class="footer-section">
+        <h4>ช่องทางการติดต่อ</h4>
+        <ul class="social">
+          <li><a href="#">Facebook : Kulthida Intha</a></li>
+          <li><a href="#">Line : 064-8737355</a></li>
+          <li><a href="#">โทร : 064-8737355</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <h2>ยินดีต้อนรับ</h2>
+    </div>
+  </footer>
+</body>
+</html>
